@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Icon?
+*.pyc
+*.log
+submission.csv
+report.pdf
+data/*
+!data/
