@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generic Award B tabular prediction pipeline.
+"""Generic tabular prediction pipeline.
 
 This script is intentionally domain-agnostic. It discovers the sample
 submission, target file, covariate files, trains a simple from-scratch model, and
@@ -163,7 +163,7 @@ def is_time_like_column(col: str) -> bool:
 def local_panel_impute(df: pd.DataFrame) -> tuple[pd.DataFrame, list[str], list[str]]:
     """Carry numeric covariates within detected entities while preserving missingness.
 
-    This mirrors the strongest Award A lesson in a domain-agnostic way: future
+    This mirrors a useful panel-modeling lesson in a domain-agnostic way: future
     covariates in panel data are often missing by entity, and local
     carry-forward/backfill is less destructive than global median imputation.
     """

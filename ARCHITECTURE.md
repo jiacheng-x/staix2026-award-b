@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Award B evaluates whether an AI pipeline can ingest an undisclosed dataset,
+The evaluation checks whether an AI pipeline can ingest an undisclosed dataset,
 perform a valid autonomous analysis, and produce both predictions and a report.
 This repository provides persistent Claude Code guidance plus reusable helper
 scripts for that setting.
@@ -37,7 +37,7 @@ where `<target_column_name>` is inferred from the task's sample submission.
 
 ## Generalization Strategy
 
-The helper script avoids assumptions about Award A categories or specific
+The helper script avoids assumptions about categories or domain-specific
 features. It uses generic discovery:
 
 - find `sample_submission.csv`

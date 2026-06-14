@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate an Award B submission file against sample_submission.csv."""
+"""Validate a submission file against sample_submission.csv."""
 
 from __future__ import annotations
 

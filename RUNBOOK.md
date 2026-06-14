@@ -41,7 +41,7 @@ report.pdf
 
 ## Before Final Push
 
-1. Ensure `data/` contains no competition data.
+1. Ensure `data/` contains no evaluation data.
 2. Commit the repository.
 3. Tag the final commit:
 
@@ -50,4 +50,4 @@ git tag award-b-submission
 git push origin award-b-submission
 ```
 
-4. Update the first markdown cell of the Award A notebook with the GitHub URL.
+4. Record the repository URL in the required submission metadata.

@@ -1,6 +1,6 @@
-# STAI-X 2026 Award B Automation Pipeline
+# Autonomous Tabular Prediction Pipeline
 
-This repository is an Award B submission scaffold for a general-purpose
+This repository is a scaffold for a general-purpose
 AI-driven data-analysis pipeline. It is designed to be opened in Claude Code and
 run with the single prompt:
 
@@ -8,7 +8,7 @@ run with the single prompt:
 Do the data analysis.
 ```
 
-The pipeline is intentionally not hardcoded to any Award A domain. It expects
+The pipeline is intentionally not hardcoded to any specific domain. It expects
 organizers to populate `data/` with a held-out tabular prediction task and a
 `data/DATA_DESCRIPTION.md` file. The agent then inspects the schema, builds a
 valid prediction workflow, writes `submission.csv` to the repository root, and
@@ -65,7 +65,7 @@ Validate the output against the sample submission:
 python scripts/validate_submission.py submission.csv data/sample_submission.csv
 ```
 
-## Award B Submission Steps
+## Repository Submission Steps
 
 1. Keep `data/` empty when pushing the final repository.
 2. Push this repository to GitHub.
@@ -76,13 +76,11 @@ git tag award-b-submission
 git push origin award-b-submission
 ```
 
-4. Put the GitHub URL in the first markdown cell of the Award A notebook.
+4. Put this GitHub URL wherever the evaluation registration asks for the repository.
 
 ## Design Notes
 
-The selected Award A notebook is
-`final_submission_temporal_state_lag_tfidf_ffill_basic.ipynb`, the state-local
-impute basic model that produced the best confirmed score (`0.837`). The Award B
-repository generalizes the useful part of that result: keep missingness
+The development case study selected a state-local
+impute basic model. This repository generalizes the useful part of that result: keep missingness
 information and prefer entity-local covariate imputation over a global fill when
 the held-out data has panel structure.

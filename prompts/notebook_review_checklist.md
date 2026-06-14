@@ -1,6 +1,6 @@
 # Output Review Checklist
 
-Use this checklist before ending an Award B run.
+Use this checklist before ending a held-out tabular prediction run.
 
 ## Data and Paths
 
@@ -36,7 +36,5 @@ row_id,<target_column_name>
 ## Repository
 
 - `data/` is empty before pushing the final repository.
-- Team name and member info are filled in the Award A notebook's first cell.
-- GitHub repository URL is filled in the Award A notebook's first cell.
 - Repository commit is tagged `award-b-submission` if the team wants a stable
   final reference.

@@ -1,6 +1,6 @@
 # Modeling Agent Workflow
 
-Use this workflow during the held-out Award B run.
+Use this workflow during a held-out tabular prediction run.
 
 ## Goals
 
